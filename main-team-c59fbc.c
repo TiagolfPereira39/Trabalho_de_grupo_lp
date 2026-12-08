@@ -1,3 +1,4 @@
+#include <stdio.h>
 #include "functions-team-c59fbc.h"
 
 int main()

@@ -3,16 +3,26 @@
 #include "functions-team-c59fbc.h"
 
 void lerArray(int vetor[N]){
-
+    char entrada[100];
+    char extra;
 
  for(int i = 0; i < N; i++){
 
  do{
     printf("Insira o %d da sequencia: ", i + 1);
-    scanf("%d", &vetor[i]);
- 
 
-    if(vetor[i] < MIN || vetor[i] > MAX)
+    if (fgets(entrada, sizeof(entrada), stdin) == NULL)
+    {
+        return;
+    }
+    
+    if (sscanf(entrada, "%d %c", &vetor[i], &extra) != 1)
+    {
+        printf("numero invalido!\n");
+        vetor[i] = MIN - 1;
+    }
+
+    else if(vetor[i] < MIN || vetor[i] > MAX)
     {
         printf("numero invalido\n");
     }
