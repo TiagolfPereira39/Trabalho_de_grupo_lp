@@ -1,5 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <math.h>
+#include <time.h>
 #include "functions-team-c59fbc.h"
 
 void lerArray(int vetor[N]){
@@ -94,4 +96,88 @@ void multiplicarUltimo(int vetor[N])
     }
 
     printf("\n");
+}
+
+void Cossenos(int vetor[N])
+{
+    float resultado;
+
+    printf("Cossenos da segunda metade do vetor:\n");
+
+    for (int i = 9 ; i < N; i++)
+    {
+        resultado = cos(vetor[i]);
+
+        printf("cos(%d) = %.4f\n", vetor[i], resultado);
+    }
+}
+
+void Matriz(int vetor[N])
+{
+    int matriz[2][N];
+
+    for (int i = 0; i < N; i++)
+    {
+        matriz[0][i] = vetor[i];
+        matriz[1][i] = rand() % (MAX - MIN + 1);
+    }
+
+    printf("Matriz 2x18:\n");
+
+    for (int i = 0; i < 2; i++)
+    {
+        for (int j = 0; j < N; j++)
+        {
+            printf("%4d", matriz[i][j]);
+        }
+
+        printf("\n");
+    }
+}
+
+void Decrescente(int vetor[N])
+{
+    int copia[N];
+    int temp;
+
+    // O 1 loop copia o vetor original
+    for (int i = 0; i < N; i++)
+    {
+        copia[i] = vetor[i];
+    }
+
+    // O 2 loop ordenar o vetor
+
+    for (int i = 0; i < N - 1; i++)
+    {
+        for (int j = 0; j < N - 1 - i; j++)
+        {
+            if (copia[j] < copia[j + 1])
+            {
+                temp = copia[j];
+                copia[j] = copia[j + 1];
+                copia[j + 1] = temp;
+            }
+        }
+    }
+
+    // O 3 loop  o resultado
+    printf("Vetor por ordem decrescente:\n");
+
+    for (int i = 0; i < N; i++)
+    {
+        printf("%d ", copia[i]);
+    }
+
+    printf("\n");
+}
+
+void MultiplosTres(int vetor[N])
+{
+    printf("Valores em posicoes multiplas de tres:\n");
+
+    for (int i = 2; i < N; i += 3)
+    {
+        printf("Posicao %d: %d\n", i + 1, vetor[i]);
+    }
 }

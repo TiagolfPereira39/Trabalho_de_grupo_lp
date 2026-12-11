@@ -1,8 +1,11 @@
 #include <stdio.h>
 #include "functions-team-c59fbc.h"
+#include <stdlib.h>
+#include <time.h>
 
 int main()
-{
+{   
+    srand(time(NULL));
    int vetor[N];
     char opcao;
     char entrada[100];
@@ -35,19 +38,19 @@ int main()
                 break;
 
             case '3':
-                printf("Selecionaste os cossenos\n");
+                Cossenos(vetor);
                 break;
 
             case '4':
-                printf("Selecionaste a matriz\n");
+                Matriz(vetor);
                 break;
 
             case '5':
-                printf("Selecionaste a ordenacao\n");
+                Decrescente(vetor);
                 break;
 
             case '6':
-                printf("Selecionaste as posicoes multiplas de 3\n");
+                MultiplosTres(vetor);
                 break;
 
             case '0':
@@ -61,4 +64,6 @@ int main()
     } while (opcao != '0');
 
 }
+
+
 

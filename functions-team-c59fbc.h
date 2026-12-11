@@ -11,5 +11,9 @@ void lerArray(int vetor[N]);
 void Menu();
 int maximo(int vetor[N]);
 void multiplicarUltimo(int vetor[N]);
+void Cossenos(int vetor[N]);
+void Matriz(int vetor[N]);
+void Decrescente(int vetor[N]);
+void MultiplosTres(int vetor[N]);
 
 #endif
