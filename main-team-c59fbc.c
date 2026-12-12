@@ -53,6 +53,10 @@ int main()
                 MultiplosTres(vetor);
                 break;
 
+            case '7':
+                printf("O produto interno e: %d\n", produtoInterno(vetor));
+                break;
+            
             case '0':
                 printf("A terminar o programa...\n");
                 break;

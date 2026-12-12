@@ -15,5 +15,6 @@ void Cossenos(int vetor[N]);
 void Matriz(int vetor[N]);
 void Decrescente(int vetor[N]);
 void MultiplosTres(int vetor[N]);
+int produtoInterno(int vetor[N]);
 
 #endif

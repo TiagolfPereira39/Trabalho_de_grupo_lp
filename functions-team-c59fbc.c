@@ -53,6 +53,7 @@ void Menu()
     printf("4. Construir matriz 2x18\n");
     printf("5. Ordenar por ordem decrescente\n");
     printf("6. Valores em posicoes multiplas de 3\n");
+    printf("7. Produto interno com um novo vetor\n");
 
     printf("\n0. Sair\n");
 
@@ -181,3 +182,20 @@ void MultiplosTres(int vetor[N])
         printf("Posicao %d: %d\n", i + 1, vetor[i]);
     }
 }
+
+int produtoInterno(int vetor[N])
+    {
+        int novoVetor[N];
+        int produto = 0;
+
+        printf("Leitura do novo vetor:\n");
+        lerArray(novoVetor);
+        printf("\n");
+
+        for (int i = 0; i < N; i++)
+        {
+            produto = produto + (vetor[i] * novoVetor[i]);
+        }
+
+        return produto;
+    }
