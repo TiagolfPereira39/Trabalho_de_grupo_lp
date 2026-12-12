@@ -54,6 +54,7 @@ void Menu()
     printf("5. Ordenar por ordem decrescente\n");
     printf("6. Valores em posicoes multiplas de 3\n");
     printf("7. Produto interno com um novo vetor\n");
+    printf("8. Minimo multiplo comum de cada dois numeros seguidos\n");
 
     printf("\n0. Sair\n");
 
@@ -199,3 +200,43 @@ int produtoInterno(int vetor[N])
 
         return produto;
     }
+
+    int minimoMultiploComum(int n1, int n2)
+    {
+        if (n1 == 0 || n2 == 0)
+        {
+            return 0;
+        }
+
+        if (n1 < 0)
+            n1 = -n1;
+
+        if (n2 < 0)
+            n2 = -n2;
+
+        int multiplo;
+        
+        if (n1 > n2)
+            multiplo = n1;
+
+        else
+            multiplo = n2;
+
+        while (multiplo % n1 != 0 || multiplo % n2 != 0 )
+            multiplo++;
+
+        return multiplo;
+    }
+
+    void mmcVetor(int vetor[N])
+    {
+        printf("Minimo multiplo comum de cada dois numeros seguidos do vetor:\n");
+
+        for (int i = 0; i < N - 1; i++)
+        {
+            int res = minimoMultiploComum(vetor[i], vetor[i + 1]);
+            printf("Minimo Multiplo Comum: %d, %d = %d\n", vetor[i], vetor[i + 1], res);
+        }
+    }
+
+

@@ -16,5 +16,7 @@ void Matriz(int vetor[N]);
 void Decrescente(int vetor[N]);
 void MultiplosTres(int vetor[N]);
 int produtoInterno(int vetor[N]);
+int minimoMultiploComum( int n1, int n2);
+void mmcVetor(int vetor[N]);
 
 #endif
