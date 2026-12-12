@@ -1,5 +1,5 @@
-#ifndef FUNCTIONS_TEAM_5_H
-#define FUNCTIONS_TEAM_5_H
+#ifndef FUNCTIONS_TEAM_11_H
+#define FUNCTIONS_TEAM_11_H
 
 
 #define N 18
@@ -19,5 +19,6 @@ int produtoInterno(int vetor[N]);
 int minimoMultiploComum( int n1, int n2);
 void mmcVetor(int vetor[N]);
 void matriz18x18(int vetor[N]);
+void determinanteMatriz(int vetor[N]);
 
 #endif

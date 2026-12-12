@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <math.h>
 #include <time.h>
-#include "functions-team-5.h"
+#include "functions-team-11.h"
 
 void lerArray(int vetor[N]){
     char entrada[100];
@@ -56,6 +56,7 @@ void Menu()
     printf("7. Produto interno com um novo vetor\n");
     printf("8. Minimo multiplo comum de cada dois numeros seguidos\n");
     printf("9. Construir matriz 18x18\n");
+    printf("10. Determinante da matriz 18x18\n");
 
     printf("\n0. Sair\n");
 
@@ -275,6 +276,56 @@ int produtoInterno(int vetor[N])
             printf("\n");
         }
     }
+
+    void determinanteMatriz(int vetor[N])
+    {
+        int crescente[N];
+        int temp;
+
+        for (int i = 0; i < N; i++)
+            crescente[i] = vetor [i];
+    
+        for (int i = 0; i < N - 1; i++)
+            for (int j = 0; j < N - 1 - i; j++)
+                if (crescente[j] > crescente[j + 1])
+                {
+                    temp = crescente[j];
+                    crescente[j] = crescente[j + 1];
+                    crescente[j + 1] = temp;
+                }
+
+        float matriz[N][N];
+        float det = 1;
+
+        for (int i = 0; i < N; i++)
+            for (int j = 0; j < N; j++)
+                matriz[i][j] = vetor[i] * crescente[j];
+        
+        for (int i = 0; i < N; i++)
+        {
+            if (matriz[i][i] == 0)
+            {
+                det = 0;
+                break;
+            }
+
+          det = det * matriz[i][i];
+          
+          for (int k = i + 1; k < N; k++)
+          {
+            float aux = matriz[k][i] / matriz[i][i];
+
+            for (int j = 0; j < N; j++)
+                matriz[k][j] = matriz[k][j] - aux * matriz[i][j];
+          }
+        }
+
+        printf("Determinante de matriz: %.2f\n", det);
+    }
+
+
+
+
 
 
 
