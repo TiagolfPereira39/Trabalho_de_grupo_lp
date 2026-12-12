@@ -57,6 +57,7 @@ void Menu()
     printf("8. Minimo multiplo comum de cada dois numeros seguidos\n");
     printf("9. Construir matriz 18x18\n");
     printf("10. Determinante da matriz 18x18\n");
+    printf("11. Menu de ajuda\n");
 
     printf("\n0. Sair\n");
 
@@ -321,6 +322,45 @@ int produtoInterno(int vetor[N])
         }
 
         printf("Determinante de matriz: %.2f\n", det);
+    }
+    
+    void ajuda()
+    {
+        printf("\n=======================================================\n");
+        printf("                   MENU DE AJUDA\n");
+        printf("=======================================================\n\n");
+        printf("Objetivo:\n");
+        printf("Ler 18 numeros inteiros entre -8 e 30, guarda-los num vetor\n");
+        printf("e por fim calcular cada uma das estatisticas do menu.\n");
+        printf("\n");
+
+        printf("Como executar:\n");
+        printf(" ./projeto.exe.       : Executa o programa.\n");
+        printf(" ./projeto.exe --help : Mostra este menu de ajuda.\n");
+        printf("\n");
+
+        printf("Opcoes do menu:\n");
+        printf("1.  Identifica o maximo de todos os elementos no vetor.\n");
+        printf("2.  Multiplica cada elemento do vetor pelo ultimo elemento.\n");
+        printf("3.  Calcula o cosseno da segunda metade dos elementos no vetor.\n");
+        printf("4.  Constroi uma matriz 2x18 (primeira linha: vetor lido e\n");
+        printf("    segunda linha : numeros aleatorios.\n");
+        printf("5.  Ordena o vetor por ordem decrescente.\n");
+        printf("6.  Mostra os valores em posicoes multiplas de 3 do vetor.\n");
+        printf("7.  Le um novo vetor e calcula o produto interno com o\n");
+        printf("    vetor inicial.\n");
+        printf("8.  Calcula o minimo multiplo comum de cada 2 numeros\n");
+        printf("    seguidos do vetor.\n");
+        printf("9.  Constroi a matriz 18x18 resultante do produto do vetor\n");
+        printf("    inicial com o mesmo vetor ordenado por ordem crescente.\n");
+        printf("10. Calcula o determinante da matriz 18x18 anterior.\n");
+        printf("11. Abre este menu de ajuda.\n");
+        printf("0.  Fecha o programa.\n");
+        printf("\n");
+
+        printf("=======================================================\n");
+
+
     }
 
 

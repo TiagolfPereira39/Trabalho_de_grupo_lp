@@ -2,9 +2,16 @@
 #include "functions-team-11.h"
 #include <stdlib.h>
 #include <time.h>
+#include <string.h>
 
-int main()
-{   
+int main(int argc, char *argv[])
+{
+    if (argc == 2 && strcmp(argv[1], "--help") == 0)   
+    {
+        ajuda();
+        return 0;
+    }
+
     srand(time(NULL));
     int vetor[N];
     int opcao;
@@ -24,7 +31,7 @@ int main()
 
         if (sscanf(entrada, " %d %c", &opcao, &extra) != 1)
         {
-            opcao = '-1';
+            opcao = -1;
         }
 
         switch (opcao)
@@ -68,6 +75,10 @@ int main()
             case 10:
                 determinanteMatriz(vetor);
                 break;
+
+            case 11:
+                ajuda();
+                break;
             
             case 0:
                 printf("A terminar o programa...\n");
@@ -77,7 +88,7 @@ int main()
                 printf("Opcao invalida!\n");
         }
 
-    } while (opcao != '0');
+    } while (opcao != 0);
 
 }
 

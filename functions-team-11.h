@@ -20,5 +20,6 @@ int minimoMultiploComum( int n1, int n2);
 void mmcVetor(int vetor[N]);
 void matriz18x18(int vetor[N]);
 void determinanteMatriz(int vetor[N]);
+void ajuda();
 
 #endif
