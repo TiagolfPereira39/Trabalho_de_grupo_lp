@@ -1,5 +1,5 @@
-#ifndef FUNCTIONS_TEAM_C59FBC_H
-#define FUNCTIONS_TEAM_C59FBC_H
+#ifndef FUNCTIONS_TEAM_5_H
+#define FUNCTIONS_TEAM_5_H
 
 
 #define N 18
@@ -18,5 +18,6 @@ void MultiplosTres(int vetor[N]);
 int produtoInterno(int vetor[N]);
 int minimoMultiploComum( int n1, int n2);
 void mmcVetor(int vetor[N]);
+void matriz18x18(int vetor[N]);
 
 #endif

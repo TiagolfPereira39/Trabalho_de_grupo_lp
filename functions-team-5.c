@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <math.h>
 #include <time.h>
-#include "functions-team-c59fbc.h"
+#include "functions-team-5.h"
 
 void lerArray(int vetor[N]){
     char entrada[100];
@@ -55,6 +55,7 @@ void Menu()
     printf("6. Valores em posicoes multiplas de 3\n");
     printf("7. Produto interno com um novo vetor\n");
     printf("8. Minimo multiplo comum de cada dois numeros seguidos\n");
+    printf("9. Construir matriz 18x18\n");
 
     printf("\n0. Sair\n");
 
@@ -238,5 +239,44 @@ int produtoInterno(int vetor[N])
             printf("Minimo Multiplo Comum: %d, %d = %d\n", vetor[i], vetor[i + 1], res);
         }
     }
+
+    void matriz18x18(int vetor[N])
+    {
+        int crescente[N];
+        int temp;
+
+        for (int i = 0; i < N; i++)
+            crescente[i] = vetor [i];
+    
+        for (int i = 0; i < N - 1; i++)
+        {
+            for (int j = 0; j < N - 1 - i; j++)
+            {
+                if (crescente[j] > crescente[j + 1])
+                {
+                    temp = crescente[j];
+                    crescente[j] = crescente[j + 1];
+                    crescente[j + 1] = temp;
+                }
+            }
+        }
+
+        int matriz[N][N];
+
+        for (int i = 0; i < N; i++)
+            for (int j = 0; j < N; j++)
+               matriz[i][j] = vetor[i] * crescente[j];
+
+        printf("Matriz 18x18:\n");
+        for (int i = 0; i < N; i++)
+        {
+            for (int j = 0; j < N; j++)
+                printf("%5d", matriz[i][j]);
+            printf("\n");
+        }
+    }
+
+
+
 
 

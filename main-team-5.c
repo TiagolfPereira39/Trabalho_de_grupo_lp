@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include "functions-team-c59fbc.h"
+#include "functions-team-5.h"
 #include <stdlib.h>
 #include <time.h>
 
@@ -59,6 +59,10 @@ int main()
 
             case '8':
                 mmcVetor(vetor);
+                break;
+
+            case '9':
+                matriz18x18(vetor);
                 break;
             
             case '0':
