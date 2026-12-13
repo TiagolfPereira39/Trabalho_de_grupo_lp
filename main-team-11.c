@@ -1,3 +1,11 @@
+/**
+ * @file main-team-11.c
+ * @brief Aqui fica a funcao principal do programa.
+ * @author Daniel (59386), Miguel (59366), Tiago Perez (59253), Tiago Pereira (59384), Davi (59529) : Grupo 11
+ * @date 2026-12-13
+ */
+
+
 #include <stdio.h>
 #include "functions-team-11.h"
 #include <stdlib.h>

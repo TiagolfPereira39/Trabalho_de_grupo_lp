@@ -1,0 +1,189 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Projeto LP - Grupo 11: Código-Fonte de functions-team-11.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Projeto LP - Grupo 11
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('functions-team-11_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">functions-team-11.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="functions-team-11_8h.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#ifndef FUNCTIONS_TEAM_11_H</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#define FUNCTIONS_TEAM_11_H</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#define N 18</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#define MIN -8</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#define MAX 30</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keywordtype">void</span> <a class="code hl_function" href="functions-team-11_8c.html#a145451683d5cacfda6a71b5ed31659bd">lerArray</a>(<span class="keywordtype">int</span> vetor[N]);</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="keywordtype">void</span> Menu();</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="keywordtype">int</span> <a class="code hl_function" href="functions-team-11_8c.html#a3eb47dfa6d8410ef7b88318f70026cba">maximo</a>(<span class="keywordtype">int</span> vetor[N]);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="keywordtype">void</span> <a class="code hl_function" href="functions-team-11_8c.html#a3b83cf445c87ac2fba56ed42105bf9c7">multiplicarUltimo</a>(<span class="keywordtype">int</span> vetor[N]);</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="keywordtype">void</span> <a class="code hl_function" href="functions-team-11_8c.html#a3349b36a0dfa2cc9ea0f3676385b362b">Cossenos</a>(<span class="keywordtype">int</span> vetor[N]);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="keywordtype">void</span> <a class="code hl_function" href="functions-team-11_8c.html#a38b51595537d511d0912eb3935b716b1">Matriz</a>(<span class="keywordtype">int</span> vetor[N]);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span><span class="keywordtype">void</span> <a class="code hl_function" href="functions-team-11_8c.html#aaf98b1e43bf374c03e50b66062b45ce3">Decrescente</a>(<span class="keywordtype">int</span> vetor[N]);</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span> </div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="keywordtype">void</span> <a class="code hl_function" href="functions-team-11_8c.html#a77687380d5ab89aac11948335c17b995">MultiplosTres</a>(<span class="keywordtype">int</span> vetor[N]);</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span></div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span> </div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span><span class="keywordtype">int</span> <a class="code hl_function" href="functions-team-11_8c.html#ae1743f1409f00f354be489d1ffc4dd91">produtoInterno</a>(<span class="keywordtype">int</span> vetor[N]);</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span></div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span> </div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span><span class="keywordtype">int</span> <a class="code hl_function" href="functions-team-11_8c.html#a98e14ffaaf7547d111305c8a9033f28d">minimoMultiploComum</a>( <span class="keywordtype">int</span> n1, <span class="keywordtype">int</span> n2);</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span></div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span> </div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="keywordtype">void</span> <a class="code hl_function" href="functions-team-11_8c.html#a09f8c90ea96a95a7fa3fbf301f8022a9">mmcVetor</a>(<span class="keywordtype">int</span> vetor[N]);</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span> </div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span><span class="keywordtype">void</span> <a class="code hl_function" href="functions-team-11_8c.html#af9d4182201acc5ef39ff0ccfc01dd38c">matriz18x18</a>(<span class="keywordtype">int</span> vetor[N]);</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span></div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span> </div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="keywordtype">void</span> <a class="code hl_function" href="functions-team-11_8c.html#a5d7acf944b6721fbd809e8a179bcb8e9">determinanteMatriz</a>(<span class="keywordtype">int</span> vetor[N]);</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span></div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span> </div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span><span class="keywordtype">void</span> <a class="code hl_function" href="functions-team-11_8c.html#a51c853815d56369e41cbc39e0efac649">ajuda</a>();</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span> </div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="afunctions-team-11_8c_html_a09f8c90ea96a95a7fa3fbf301f8022a9"><div class="ttname"><a href="functions-team-11_8c.html#a09f8c90ea96a95a7fa3fbf301f8022a9">mmcVetor</a></div><div class="ttdeci">void mmcVetor(int vetor[N])</div><div class="ttdoc">calcula o minimo multiplo comum de cada 2 numeros seguidos do vetor.</div><div class="ttdef"><b>Definição</b> functions-team-11.c:257</div></div>
+<div class="ttc" id="afunctions-team-11_8c_html_a145451683d5cacfda6a71b5ed31659bd"><div class="ttname"><a href="functions-team-11_8c.html#a145451683d5cacfda6a71b5ed31659bd">lerArray</a></div><div class="ttdeci">void lerArray(int vetor[N])</div><div class="ttdef"><b>Definição</b> functions-team-11.c:15</div></div>
+<div class="ttc" id="afunctions-team-11_8c_html_a3349b36a0dfa2cc9ea0f3676385b362b"><div class="ttname"><a href="functions-team-11_8c.html#a3349b36a0dfa2cc9ea0f3676385b362b">Cossenos</a></div><div class="ttdeci">void Cossenos(int vetor[N])</div><div class="ttdoc">esta funcao devolve o valor do cosseno da ultima metade do vetor.</div><div class="ttdef"><b>Definição</b> functions-team-11.c:118</div></div>
+<div class="ttc" id="afunctions-team-11_8c_html_a38b51595537d511d0912eb3935b716b1"><div class="ttname"><a href="functions-team-11_8c.html#a38b51595537d511d0912eb3935b716b1">Matriz</a></div><div class="ttdeci">void Matriz(int vetor[N])</div><div class="ttdoc">cria uma matriz com numeros aleatorios entre -8 e 31.</div><div class="ttdef"><b>Definição</b> functions-team-11.c:133</div></div>
+<div class="ttc" id="afunctions-team-11_8c_html_a3b83cf445c87ac2fba56ed42105bf9c7"><div class="ttname"><a href="functions-team-11_8c.html#a3b83cf445c87ac2fba56ed42105bf9c7">multiplicarUltimo</a></div><div class="ttdeci">void multiplicarUltimo(int vetor[N])</div><div class="ttdoc">esta funcao multiplica todos os numeros do array pelo ultimo elemento.</div><div class="ttdef"><b>Definição</b> functions-team-11.c:94</div></div>
+<div class="ttc" id="afunctions-team-11_8c_html_a3eb47dfa6d8410ef7b88318f70026cba"><div class="ttname"><a href="functions-team-11_8c.html#a3eb47dfa6d8410ef7b88318f70026cba">maximo</a></div><div class="ttdeci">int maximo(int vetor[N])</div><div class="ttdoc">esta funcao le o numero maximo do vetor.</div><div class="ttdef"><b>Definição</b> functions-team-11.c:78</div></div>
+<div class="ttc" id="afunctions-team-11_8c_html_a51c853815d56369e41cbc39e0efac649"><div class="ttname"><a href="functions-team-11_8c.html#a51c853815d56369e41cbc39e0efac649">ajuda</a></div><div class="ttdeci">void ajuda()</div><div class="ttdoc">esta funcao da print do menu de ajuda.</div><div class="ttdef"><b>Definição</b> functions-team-11.c:361</div></div>
+<div class="ttc" id="afunctions-team-11_8c_html_a5d7acf944b6721fbd809e8a179bcb8e9"><div class="ttname"><a href="functions-team-11_8c.html#a5d7acf944b6721fbd809e8a179bcb8e9">determinanteMatriz</a></div><div class="ttdeci">void determinanteMatriz(int vetor[N])</div><div class="ttdoc">calcula o determinante da matriz anterior atraves do escalonamento da matriz.</div><div class="ttdef"><b>Definição</b> functions-team-11.c:310</div></div>
+<div class="ttc" id="afunctions-team-11_8c_html_a77687380d5ab89aac11948335c17b995"><div class="ttname"><a href="functions-team-11_8c.html#a77687380d5ab89aac11948335c17b995">MultiplosTres</a></div><div class="ttdeci">void MultiplosTres(int vetor[N])</div><div class="ttdoc">esta funcao escreve os numeros do array de 3 em 3</div><div class="ttdef"><b>Definição</b> functions-team-11.c:194</div></div>
+<div class="ttc" id="afunctions-team-11_8c_html_a98e14ffaaf7547d111305c8a9033f28d"><div class="ttname"><a href="functions-team-11_8c.html#a98e14ffaaf7547d111305c8a9033f28d">minimoMultiploComum</a></div><div class="ttdeci">int minimoMultiploComum(int n1, int n2)</div><div class="ttdoc">calcula o minimo multiplo comum entre 2 numeros.</div><div class="ttdef"><b>Definição</b> functions-team-11.c:225</div></div>
+<div class="ttc" id="afunctions-team-11_8c_html_aaf98b1e43bf374c03e50b66062b45ce3"><div class="ttname"><a href="functions-team-11_8c.html#aaf98b1e43bf374c03e50b66062b45ce3">Decrescente</a></div><div class="ttdeci">void Decrescente(int vetor[N])</div><div class="ttdoc">ordena e imprime o vetor por ordem decrescente.</div><div class="ttdef"><b>Definição</b> functions-team-11.c:156</div></div>
+<div class="ttc" id="afunctions-team-11_8c_html_ae1743f1409f00f354be489d1ffc4dd91"><div class="ttname"><a href="functions-team-11_8c.html#ae1743f1409f00f354be489d1ffc4dd91">produtoInterno</a></div><div class="ttdeci">int produtoInterno(int vetor[N])</div><div class="ttdoc">esta funcao le um novo vetor e calcula o produto interno com o vetor inicial.</div><div class="ttdef"><b>Definição</b> functions-team-11.c:205</div></div>
+<div class="ttc" id="afunctions-team-11_8c_html_af9d4182201acc5ef39ff0ccfc01dd38c"><div class="ttname"><a href="functions-team-11_8c.html#af9d4182201acc5ef39ff0ccfc01dd38c">matriz18x18</a></div><div class="ttdeci">void matriz18x18(int vetor[N])</div><div class="ttdoc">cria a matriz 18x18 multiplicando o vetor inicial pelo vetor ordenado por ordem crescente.</div><div class="ttdef"><b>Definição</b> functions-team-11.c:269</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="functions-team-11_8h.html">functions-team-11.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

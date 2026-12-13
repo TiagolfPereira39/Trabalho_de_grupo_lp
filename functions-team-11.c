@@ -1,3 +1,10 @@
+/**
+ * @file functions-team-11.c
+ * @brief Aqui contem a implementacao de todas as funcoes de leitura e calculo e também o menu de ajuda do programa.
+ * @author Daniel (59386), Miguel (59366), Tiago Perez (59253), Tiago Pereira (59384), Davi (59529) : Grupo 11
+ * @date 2026-12-13
+ */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>
@@ -194,15 +201,18 @@ void MultiplosTres(int vetor[N])
     }
 }
 
+// le um novo vetor e calcula o produto interno com o vetor inicial
 int produtoInterno(int vetor[N])
     {
         int novoVetor[N];
         int produto = 0;
 
+        // le os 18 numeros do novo vetor
         printf("Leitura do novo vetor:\n");
         lerArray(novoVetor);
         printf("\n");
 
+        // loop para multiplicar os elementos da mesma posicao e somar tudo
         for (int i = 0; i < N; i++)
         {
             produto = produto + (vetor[i] * novoVetor[i]);
@@ -211,13 +221,16 @@ int produtoInterno(int vetor[N])
         return produto;
     }
 
+    // esta funcao calcula o minimo multiplo comum entre 2 numeros
     int minimoMultiploComum(int n1, int n2)
     {
+        // se um dos numeros for 0 o minimo multiplo comum da 0 tambem
         if (n1 == 0 || n2 == 0)
         {
             return 0;
         }
 
+        // passa os numeros negativos para positivos
         if (n1 < 0)
             n1 = -n1;
 
@@ -225,19 +238,22 @@ int produtoInterno(int vetor[N])
             n2 = -n2;
 
         int multiplo;
-        
+
+        // escolhe o maior dos 2 numeros
         if (n1 > n2)
             multiplo = n1;
 
         else
             multiplo = n2;
 
+        // aumenta o multiplo ate ser divisivel pelos 2 numeros    
         while (multiplo % n1 != 0 || multiplo % n2 != 0 )
             multiplo++;
 
         return multiplo;
     }
 
+    // esta funcao calcula o minimo multiplo comum de cada 2 numeros seguidos do vetor.
     void mmcVetor(int vetor[N])
     {
         printf("Minimo multiplo comum de cada dois numeros seguidos do vetor:\n");
@@ -249,14 +265,17 @@ int produtoInterno(int vetor[N])
         }
     }
 
+    // esta funcao cria a matriz 18x18 multiplicando o vetor inicial pelo vetor ordenado por ordem crescente
     void matriz18x18(int vetor[N])
     {
         int crescente[N];
         int temp;
 
+        // 0 1 loop que copia o vetor original
         for (int i = 0; i < N; i++)
             crescente[i] = vetor [i];
-    
+        
+        // 0 2 loop que ordena o vetor por ordem crescente
         for (int i = 0; i < N - 1; i++)
         {
             for (int j = 0; j < N - 1 - i; j++)
@@ -272,10 +291,12 @@ int produtoInterno(int vetor[N])
 
         int matriz[N][N];
 
+        // 0 3 loop que cria a matriz 18x18 multiplicando os 2 vetores
         for (int i = 0; i < N; i++)
             for (int j = 0; j < N; j++)
                matriz[i][j] = vetor[i] * crescente[j];
 
+        // 0 4 loop que imprime a matriz
         printf("Matriz 18x18:\n");
         for (int i = 0; i < N; i++)
         {
@@ -285,14 +306,17 @@ int produtoInterno(int vetor[N])
         }
     }
 
+    // calcula o determinante da matriz anterior atraves do escalonamento da matriz 
     void determinanteMatriz(int vetor[N])
     {
         int crescente[N];
         int temp;
 
+        // 0 1 loop  que copia o vetor original
         for (int i = 0; i < N; i++)
             crescente[i] = vetor [i];
-    
+        
+        // 0 2 loop que ordena o vetor por ordem crescente
         for (int i = 0; i < N - 1; i++)
             for (int j = 0; j < N - 1 - i; j++)
                 if (crescente[j] > crescente[j + 1])
@@ -301,14 +325,16 @@ int produtoInterno(int vetor[N])
                     crescente[j] = crescente[j + 1];
                     crescente[j + 1] = temp;
                 }
-
+        
         float matriz[N][N];
         float det = 1;
 
+        // 0 3 loop que constroi a matriz
         for (int i = 0; i < N; i++)
             for (int j = 0; j < N; j++)
                 matriz[i][j] = vetor[i] * crescente[j];
         
+        // aqui e aplicado o escalonamento da matriz
         for (int i = 0; i < N; i++)
         {
             if (matriz[i][i] == 0)
@@ -331,6 +357,7 @@ int produtoInterno(int vetor[N])
         printf("Determinante de matriz: %.2f\n", det);
     }
     
+    // funcao que da print do menu de ajuda
     void ajuda()
     {
         printf("\n=======================================================\n");
