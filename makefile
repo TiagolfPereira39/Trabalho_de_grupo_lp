@@ -7,4 +7,7 @@ projeto.exe: main-team-11.c functions-team-11.c functions-team-11.h
 run: projeto.exe
 	./projeto.exe
 
-.PHONY: run
+clean:
+	rm -f *.o projeto.exe
+
+.PHONY: run clean
