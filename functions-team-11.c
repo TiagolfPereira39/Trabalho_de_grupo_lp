@@ -4,6 +4,7 @@
 #include <time.h>
 #include "functions-team-11.h"
 
+// esta funcao serve apenas para ler os numero do array
 void lerArray(int vetor[N]){
     char entrada[100];
     char extra;
@@ -41,6 +42,7 @@ printf("Numeros selecionados:\n");
 
 }
 
+// funcao da print do menu
 void Menu()
 {
     printf("\n========================================\n");
@@ -65,6 +67,7 @@ void Menu()
     printf("Escolha uma opcao: \n");
 }
 
+// funcao ler o numero maximo do vetor
 int maximo(int vetor[N])
 {
     int maior = vetor[0];
@@ -80,6 +83,7 @@ int maximo(int vetor[N])
     return maior;
 }
 
+// funcao multiplica todos os numeros do array pelo ultimo elemento
 void multiplicarUltimo(int vetor[N])
 {
     int ultimo = vetor[N - 1];
@@ -103,6 +107,7 @@ void multiplicarUltimo(int vetor[N])
     printf("\n");
 }
 
+// funcao escreve o valor do cosseno da ultima metade do vetor
 void Cossenos(int vetor[N])
 {
     float resultado;
@@ -117,6 +122,7 @@ void Cossenos(int vetor[N])
     }
 }
 
+// Cria uma matriz com numero aleatorios entre -8 e 31
 void Matriz(int vetor[N])
 {
     int matriz[2][N];
@@ -177,6 +183,7 @@ void Decrescente(int vetor[N])
     printf("\n");
 }
 
+// funcao escreve os numero do array de 3 em 3
 void MultiplosTres(int vetor[N])
 {
     printf("Valores em posicoes multiplas de tres:\n");
